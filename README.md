@@ -14,6 +14,6 @@ Research data for *Designing Domestic Multi-Robot Ecosystems: Understanding User
 - [Study 1 · 16 transcripts](data/Study_1/Transcripts)
 - [Study 2 · 20 transcripts](data/Study_2/Transcripts)
 
-Each UTF-8 text file contains one Chinese transcript. Filenames match participant IDs in the paper. The transcripts omit named speaker labels, recording dates and embedded images. Audio recordings are excluded.
+Each UTF-8 text file contains one Chinese transcript. Filenames match participant IDs in the paper. The transcripts omit named speaker labels and recording dates. Audio recordings are excluded.
 
 Please respect participants’ privacy and cite the paper when using these data.
